@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="calculator-app">
+      <div class="calculator-card">
+        <div class="calculator-header">
+          <h1>Calculator</h1>
+          <p>Simple arithmetic with a clean interface.</p>
+        </div>
+
+        <div class="calculator-controls">
+          <label>
+            First number
+            <input id="value1" type="number" placeholder="Enter a number" />
+          </label>
+
+          <label>
+            Operation
+            <select id="operation">
+              <option value="add">Add (+)</option>
+              <option value="subtract">Subtract (-)</option>
+              <option value="multiply">Multiply (×)</option>
+              <option value="divide">Divide (÷)</option>
+            </select>
+          </label>
+
+          <label>
+            Second number
+            <input id="value2" type="number" placeholder="Enter a number" />
+          </label>
+
+          <div class="button-row">
+            <button id="calculateBtn" class="primary">Calculate</button>
+            <button id="clearBtn" class="secondary">Clear</button>
+          </div>
+        </div>
+
+        <div class="calculator-result">
+          <span>Result</span>
+          <output id="result">—</output>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
